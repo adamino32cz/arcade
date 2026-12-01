@@ -4,7 +4,7 @@ Jedno úvodní menu se třemi arkádovými automaty:
 
 1. **Snake** — spustí živou hru na [adamino32cz.github.io/snake3d](https://adamino32cz.github.io/snake3d/)
 2. **KOSTKA** — spustí živou hru na [adamino32cz.github.io/tetris3d](https://adamino32cz.github.io/tetris3d/)
-3. **Vesmírná střílečka** — zatím „již brzy“
+3. **Vesmírná střílečka** — spustí [střílečku](shooter/) v tomto projektu
 
 Ovládání: klik, šipky + Enter, nebo klávesy 1 / 2 / 3.
 
