@@ -13,3 +13,7 @@ Tento repozitář je jen rozcestník (HTML/CSS). Samotné hry Snake a KOSTKA zů
 ## Spuštění
 
 Otevři `index.html` v prohlížeči, nebo živě: https://adamino32cz.github.io/arcade/
+
+## Písma
+
+Lokálně přibalená písma **Press Start 2P** a **Exo 2** (SIL Open Font License). Licence jsou ve složce `fonts/`.
